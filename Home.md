@@ -14,7 +14,7 @@ source myvenv/Scripts/Activate # source는 .으로 대체 가능
 
 ```
 
-![가상환경 켜기](C:\Users\boram\OneDrive\사진\Screenshots\가상환경 켜기.png)
+
 
 ## 1.2. Project 생성
 
@@ -25,7 +25,6 @@ django-admin startproject project_name
 
 ```
 
-![프로젝트 생성](C:\Users\boram\OneDrive\사진\Screenshots\프로젝트 생성.png)
 
 - 프로젝트를 생성한 후에는 그 폴더 안으로 터미널 경로를 이동합니다. 
 
@@ -34,7 +33,7 @@ cd project_name
 
 ```
 
-![터미널 경로 이동](C:\Users\boram\OneDrive\사진\Screenshots\터미널 경로 이동.png)
+
 
 ## 1.3. Django 서버 작동시키기
 
@@ -65,7 +64,7 @@ python manage.py startapp app_name
 
 ```
 
-![앱 생성](C:\Users\boram\OneDrive\사진\Screenshots\앱 생성.png)
+
 
 ## 2.2. Project에 App의 존재 알리기 : settings.py
 
@@ -88,7 +87,7 @@ INSTALLED_APPS = [
 
 ```
 
-![settings.py](C:\Users\boram\OneDrive\사진\Screenshots\settings.py.png)
+
 
 # 3. Template 만들기
 
@@ -103,7 +102,7 @@ INSTALLED_APPS = [
 
 ```
 
-![page_name.html](C:\Users\boram\OneDrive\사진\Screenshots\page_name.html.png)
+
 
 # 4. 앱 기능 구현하기 : views.py에 함수 만들기
 
@@ -121,7 +120,7 @@ def page_name(request):
 
 ```
 
-![views.py](C:\Users\boram\OneDrive\사진\Screenshots\views.py.png)
+
 
 # 5. URL 요청을 views에 연결하기 : urls.py
 
@@ -142,7 +141,7 @@ urlpatterns = [
 
 ```
 
-![urls.py](C:\Users\boram\OneDrive\사진\Screenshots\urls.py.png)
+
 
 - `path`는 3가지의 인수를 받습니다.  `path(route, 함수, path_name)`
   - `route` : 도메인 뒤에 붙는 url 부분
